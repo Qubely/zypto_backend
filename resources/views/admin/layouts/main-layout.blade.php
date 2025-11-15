@@ -1,10 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" class="dark-style layout-menu-fixed" dir="ltr">
-
 <head>
     @include('admin.includes.header-resource', ['tabTitle' => $tabTitle ?? 'Site Title'])
 </head>
-
 <body>
     <!-- Modal -->
     <div class="modal fade editmodal edimodalGlob" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
