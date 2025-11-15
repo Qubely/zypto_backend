@@ -1,0 +1,55 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Zypto - Faster Delivery",
+        "version": "1.0.0"
+    },
+    "servers": [
+        {
+            "url": "http://172.16.16.253/zypto_backend/public",
+            "description": "Zypto Local Developent Api Server"
+        }
+    ],
+    "paths": {
+        "/api/v1/test": {
+            "get": {
+                "tags": [
+                    "Test"
+                ],
+                "summary": "Test API Endpoint",
+                "operationId": "9ba509533f0cc5f54cd1d816b070b792",
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "data": {
+                                            "type": "array",
+                                            "items": {
+                                                "type": "string"
+                                            },
+                                            "example": []
+                                        },
+                                        "message": {
+                                            "type": "string",
+                                            "example": "API is working!"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "tags": [
+        {
+            "name": "Test",
+            "description": "Test"
+        }
+    ]
+}
