@@ -3,11 +3,11 @@ $r = \Route::getFacadeRoot()->current()->uri();
 $c = "nav-md";
 @endphp
 <!DOCTYPE html>
-<html lang="en" class="light-style layout-menu-fixed" dir="ltr">
+<html lang="en" data-theme="dark" style="--primary-600: #dc2626;">
 <head>
     @include('admin.includes.header-resource',['tabTitle' => $tabTitle ?? "Site Title"])
 </head>
-<body class="authentication-bg">
+<body>
     @yield('page')
     @include('admin.includes.footer-resource',["react"=>$react ?? []])
 </body>

@@ -1,13 +1,17 @@
 @extends('admin.layouts.main-layout',["tabTitle" => config('i.service_name')." | ".pxLang($data['lang'],'breadCum.title') ])
 @section('page')
 @section('breadCum')
-    <h4 class="mb-0">{{pxLang($data['lang'],'breadCum.title')}}</h4>
-    <div class="page-title-right">
-        <ol class="breadcrumb m-0">
-            <li class="breadcrumb-item"><a href="{{url('/')}}">{{pxLang($data['lang'],'breadCum.b1')}} </a></li>
-            <li class="breadcrumb-item active">{{pxLang($data['lang'],'breadCum.b2')}} </li>
-        </ol>
-    </div>
+    <h6 class="fw-semibold mb-0">{{pxLang($data['lang'],'breadCum.title')}}</h6>
+    <ul class="d-flex align-items-center gap-2">
+        <li class="fw-medium">
+            <a href="{{url('/')}}" class="d-flex align-items-center gap-1 hover-text-primary">
+                {{pxLang($data['lang'],'breadCum.b1')}}
+            </a>
+        </li>
+        <li class="fw-medium">
+            / {{pxLang($data['lang'],'breadCum.b2')}}
+        </li>
+    </ul>
 @endsection
 <div id="pageSideBar" class="pageSideBar">
     <a href="javascript:void(0)" class="closebtn closeNav">×</a>
@@ -29,7 +33,7 @@
                     <form id="frmUpdateAdminUserPasssword" autocomplete="off">
                         <div class="row">
                             <div class="col-md-4">
-                                <div class="card p-2 shadow-card card-border">
+                                <div class="card p-10 shadow-card card-border">
                                     <div class="row">
                                         <div class="col-md-12">
                                             <div class="row">

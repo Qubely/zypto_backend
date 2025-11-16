@@ -1,12 +1,10 @@
-<div class="container-fluid">
-    <div class="row">
-        <div class="col-sm-6">
-            2025-2030 © {{config('i.service_name')}}
+<footer class="d-footer">
+    <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+        <p class="mb-0">© 2026-2030 {{config('i.service_name')}} . All Rights Reserved.</p>
         </div>
-        <div class="col-sm-6">
-            <div class="text-sm-end d-none d-sm-block">
-                Powered By <i class="mdi mdi-heart text-danger"></i> by <a href="{{config('i.service_domain')}}" target="_blank" class="text-reset">{{config('i.service_name')}}</a>
-            </div>
+        <div class="col-auto">
+        <p class="mb-0">Made by <span class="text-primary-600"> {{config('i.service_name')}} </span></p>
         </div>
     </div>
-</div>
+</footer>

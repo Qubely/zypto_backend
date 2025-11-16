@@ -22,13 +22,14 @@ class SetBootConfig
         if(!empty($app_data) ) {
             config(['a' => $app_data]);
             config(['i' => [
-                    'service_name' => "Service Name",
+                    'service_name' => "Zypto",
                     "service_domain"=> "domain.com",
                     "address"=>"Address",
                     "mobile_number" =>"01XXX0017454",
                     "service_email" =>"email@domain.com",
                     'logo'=>url('images/system/logo.png'),
                     'favicon'=>url('images/system/favicon.png'),
+                    'auth_bg'=>url('images/system/bgs/0.gif'),
                 ]
             ]);
             foreach (uploadsDir() as $key => $path) {

@@ -10,6 +10,9 @@ return [
         'b2' => '',
         'b3' => ''
     ],
+    'text' => [
+        'welcome_message' => 'Welcome back! please enter your detail'
+    ],
     'mgs' => [
         'no_user' => 'User not found, try again',
         'ac_disabled' => 'Your account was disabled, please contact admin',

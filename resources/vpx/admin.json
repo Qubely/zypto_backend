@@ -1,5 +1,5 @@
 {
-    "layout": "Minible",
+    "layout": "WowDash",
     "baseAuth": "admin",
     "authModel": "AdminUser"
 }

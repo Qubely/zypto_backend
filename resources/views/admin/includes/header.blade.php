@@ -1,77 +1,107 @@
- <header id="page-topbar">
-    <div class="navbar-header">
-        <div class="d-flex">
-            <!-- LOGO -->
-            <div class="navbar-brand-box">
-                <a href="{{url('admin/dashboard')}}" class="logo logo-dark">
-                    <span class="logo-sm">
-                        <img src="{{config('i.favicon')}}" alt="" class="admin-logo-sm">
-                    </span>
-                    <span class="logo-lg">
-                        <img src="{{config('i.logo')}}" alt="" class="admin-logo-lg">
-                    </span>
-                </a>
-
-                <a href="{{url('admin/dashboard')}}" class="logo logo-light">
-                    <span class="logo-sm">
-                        <img src="{{config('i.favicon')}}" alt="" class="admin-logo-sm">
-                    </span>
-                    <span class="logo-lg">
-                        <img src="{{config('i.logo')}}" alt="" class="admin-logo-lg">
-                    </span>
-                </a>
-            </div>
-            <button type="button" class="btn btn-sm px-3 font-size-16 header-item waves-effect vertical-menu-btn">
-                <i class="fa fa-fw fa-bars"></i>
+ <div class="navbar-header">
+    <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+        <div class="d-flex flex-wrap align-items-center gap-4">
+            <button type="button" class="sidebar-toggle">
+                <iconify-icon icon="heroicons:bars-3-solid" class="icon text-2xl non-active"></iconify-icon>
+                <iconify-icon icon="iconoir:arrow-right" class="icon text-2xl active"></iconify-icon>
             </button>
+            <button type="button" class="sidebar-mobile-toggle">
+                <iconify-icon icon="heroicons:bars-3-solid" class="icon"></iconify-icon>
+            </button>
+            <form class="navbar-search">
+            <input type="text" name="search" placeholder="Search">
+                <iconify-icon icon="ion:search-outline" class="icon"></iconify-icon>
+            </form>
         </div>
-        <div class="d-flex">
-            <div class="dropdown d-inline-block">
-                <button type="button" class="btn header-item noti-icon waves-effect" id="page-header-notifications-dropdown" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                    <i class="bx bx-bell"></i>
-                    <span class="badge bg-danger rounded-pill" id="notiCount">0</span>
-                </button>
-                <div class="dropdown-menu dropdown-menu-lg dropdown-menu-end p-0" aria-labelledby="page-header-notifications-dropdown" style="">
-                    <div class="p-3">
-                        <div class="row align-items-center">
-                            <div class="col">
-                                <h5 class="m-0 font-size-16"> Notifications </h5>
-                            </div>
-                            <div class="col-auto">
-                                <a href="#!" class="small"> Mark all as read</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div  class="" id="notificationBar">
-                      <div class="ms-3 text-dark notification-item"> No notification yet</div>
-                    </div>
-                    <div class="p-2 border-top">
-                        <div class="d-grid">
-                            <a class="btn btn-sm btn-link font-size-14 text-center" href="javascript:void(0)">
-                                <i class="uil-arrow-circle-right me-1"></i> View More..
-                            </a>
-                        </div>
-                    </div>
+        </div>
+        <div class="col-auto">
+        <div class="d-flex flex-wrap align-items-center gap-3">
+            <button type="button" data-theme-toggle="" class="w-40-px h-40-px bg-neutral-200 rounded-circle d-flex justify-content-center align-items-center" aria-label="dark">dark</button>
+            <div class="dropdown">
+            <button class="has-indicator w-40-px h-40-px bg-neutral-200 rounded-circle d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown">
+                <iconify-icon icon="mage:email" class="text-primary-light text-xl"></iconify-icon>
+            </button>
+            <div class="dropdown-menu to-top dropdown-menu-lg p-0">
+                <div class="m-16 py-12 px-16 radius-8 bg-primary-50 mb-16 d-flex align-items-center justify-content-between gap-2">
+                <div>
+                    <h6 class="text-lg text-primary-light fw-semibold mb-0">Message</h6>
                 </div>
-            </div>
-            <div class="dropdown d-inline-block">
-                <button type="button" class="btn header-item waves-effect" id="page-header-user-dropdown" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                    <img class="rounded-circle header-profile-user" src="{{ getRowImage(Auth::user(),'80X80') }}" alt="Header Avatar">
-                    <span class="d-none d-xl-inline-block ms-1 fw-medium font-size-15">{{Auth::user()->name}}</span>
-                    <i class="uil-angle-down d-none d-xl-inline-block font-size-15"></i>
-                </button>
-                <div class="dropdown-menu dropdown-menu-end">
-                     <a class="dropdown-item" href="{{url('admin/setup/profile-update')}}"><i class="bx bx-user fs-18 align-middle me-1 text-muted"></i> <span class="align-middle"> My Profile  </span></a>
-                    <a class="dropdown-item" href="{{url('admin/setup/password-update')}}"><i class="bx bx-lock fs-18 align-middle me-1 text-muted"></i> <span class="align-middle"> Change Password  </span></a>
-                    <a class="dropdown-item" href="{{url('admin/logout')}}"><i class="bx bx-log-out-circle fs-18 align-middle me-1 text-muted"></i> <span class="align-middle"> Sign out</span></a>
+                <span class="text-primary-600 fw-semibold text-lg w-40-px h-40-px rounded-circle bg-base d-flex justify-content-center align-items-center">05</span>
                 </div>
-            </div>
 
-            <div class="dropdown d-inline-block">
-                <button type="button" class="btn header-item noti-icon right-bar-toggle waves-effect">
-                    <i class="uil-cog"></i>
-                </button>
+                <div class="max-h-400-px overflow-y-auto scroll-sm pe-4">
+                </div>
+
+                <div class="text-center py-12 px-16">
+                <a href="javascript:void(0)" class="text-primary-600 fw-semibold text-md">See All Message</a>
+                </div>
             </div>
+            </div><!-- Message dropdown end -->
+
+            <div class="dropdown">
+            <button class="has-indicator w-40-px h-40-px bg-neutral-200 rounded-circle d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown">
+                <iconify-icon icon="iconoir:bell" class="text-primary-light text-xl"></iconify-icon>
+            </button>
+            <div class="dropdown-menu to-top dropdown-menu-lg p-0">
+                <div class="m-16 py-12 px-16 radius-8 bg-primary-50 mb-16 d-flex align-items-center justify-content-between gap-2">
+                    {{-- <div>
+                        <h6 class="text-lg text-primary-light fw-semibold mb-0">Notifications</h6>
+                    </div>
+                    <span class="text-primary-600 fw-semibold text-lg w-40-px h-40-px rounded-circle bg-base d-flex justify-content-center align-items-center">05</span> --}}
+                </div>
+
+                <div class="max-h-400-px overflow-y-auto scroll-sm pe-4">
+                    {{-- <a href="javascript:void(0)" class="px-24 py-12 d-flex align-items-start gap-3 mb-2 justify-content-between">
+                        <div class="text-black hover-bg-transparent hover-text-primary d-flex align-items-center gap-3">
+                        <span class="w-44-px h-44-px bg-success-subtle text-success-main rounded-circle d-flex justify-content-center align-items-center flex-shrink-0">
+                            <iconify-icon icon="bitcoin-icons:verify-outline" class="icon text-xxl"></iconify-icon>
+                        </span>
+                        <div>
+                            <h6 class="text-md fw-semibold mb-4">Congratulations</h6>
+                            <p class="mb-0 text-sm text-secondary-light text-w-200-px">Your profile has been Verified. Your
+                            profile has been Verified</p>
+                        </div>
+                        </div>
+                        <span class="text-sm text-secondary-light flex-shrink-0">23 Mins ago</span>
+                    </a> --}}
+                </div>
+                <div class="text-center py-12 px-16">
+                    <a href="javascript:void(0)" class="text-primary-600 fw-semibold text-md">See All Notification</a>
+                </div>
+            </div>
+            </div>
+            <div class="dropdown">
+            <button class="d-flex justify-content-center align-items-center rounded-circle" type="button" data-bs-toggle="dropdown">
+                <img src="{{ getRowImage(Auth::user(),'80X80') }}" alt="image" class="w-40-px h-40-px object-fit-cover rounded-circle">
+            </button>
+            <div class="dropdown-menu to-top dropdown-menu-sm">
+                <div class="py-12 px-16 radius-8 bg-primary-50 mb-16 d-flex align-items-center justify-content-between gap-2">
+                <div>
+                    <h6 class="text-lg text-primary-light fw-semibold mb-2">{{Auth::user()->name}}</h6>
+                    <span class="text-secondary-light fw-medium text-sm">Admin</span>
+                </div>
+                <button type="button" class="hover-text-danger">
+                    <iconify-icon icon="radix-icons:cross-1" class="icon text-xl"></iconify-icon>
+                </button>
+                </div>
+                <ul class="to-top-list">
+                <li>
+                    <a class="dropdown-item text-black px-0 py-8 hover-bg-transparent hover-text-primary d-flex align-items-center gap-3" href="{{url('admin/setup/profile-update')}}">
+                    <iconify-icon icon="solar:user-linear" class="icon text-xl"></iconify-icon> My Profile</a>
+                </li>
+                <li>
+                    <a class="dropdown-item text-black px-0 py-8 hover-bg-transparent hover-text-primary d-flex align-items-center gap-3" href="{{url('admin/setup/password-update')}}">
+                    <iconify-icon icon="tabler:message-check" class="icon text-xl"></iconify-icon> Change Password </a>
+                </li>
+                <li>
+                    <a class="dropdown-item text-black px-0 py-8 hover-bg-transparent hover-text-danger d-flex align-items-center gap-3" href="{{url('admin/logout')}}">
+                    <iconify-icon icon="lucide:power" class="icon text-xl"></iconify-icon> Log Out</a>
+                </li>
+                </ul>
+            </div>
+            </div>
+        </div>
         </div>
     </div>
-</header>
+</div>

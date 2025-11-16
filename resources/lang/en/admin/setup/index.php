@@ -6,7 +6,7 @@ return [
     'update' => '',
     'breadCum' => [
         'title' => 'Profile Setup',
-        'b1' => '',
+        'b1' => 'Change Initial Password',
         'b2' => '',
         'b3' => ''
     ],
